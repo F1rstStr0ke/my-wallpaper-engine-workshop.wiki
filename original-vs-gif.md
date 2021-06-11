@@ -1,4 +1,5 @@
 ### Original
+This video has sound effects and has a high frame rate                                                   
 ![](https://github.com/F1rstStr0ke/my-wallpaper-engine-workshop/blob/master/docs/img/save_performance_original.gif)
 ![Steam File Size](https://img.shields.io/steam/size/2512601546?style=for-the-badge)
 ### Save performance (Gif)
