@@ -1,9 +1,11 @@
 ### Original
 This video has sound effects and has a high frame rate                                                   
+`         Name            CPU     Memory     Disk      GPU     Power Usage     GPU engine   `                
 ![](https://github.com/F1rstStr0ke/my-wallpaper-engine-workshop/blob/master/docs/img/save_performance_original.gif)
 ![Steam File Size](https://img.shields.io/steam/size/2512601546?style=for-the-badge)
 ### Save performance (Gif)
-This image is a gif high quality not a video to save computer performance (save cpu ram & gpu usage)
+This image is a gif high quality not a video to save computer performance (save cpu ram & gpu usage)                       
+`         Name            CPU     Memory     Disk      GPU     Power Usage     GPU engine   `                          
 ![](https://github.com/F1rstStr0ke/my-wallpaper-engine-workshop/blob/master/docs/img/save_performance_gif.gif)
 ![Steam File Size](https://img.shields.io/steam/size/2512619306?style=for-the-badge)
 
